@@ -67,12 +67,14 @@ int main() {
     char command[20];
     cout << "Welcome to Zuul Adventure! Type QUIT to exit.\n";
 
+    // main game loop
     while (true) {
+      // current room infor 
         cout << "\nYou are in " << currentRoom->getName() << ".\n";
         cout << currentRoom->getDescription() << "\n";
         currentRoom->displayExits();
         currentRoom->displayItems();
-
+	// get player command 
         cout << "> ";
         cin >> command;
 
