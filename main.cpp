@@ -125,5 +125,22 @@ int main() {
     }
 
     cout << "Game Over.\n";
+    // cleanup rooms
+delete lab;
+delete hall;
+delete library;
+delete courtyard;
+delete dungeon;
+delete tower;
+delete kitchen;
+delete armory;
+delete throne;
+delete cave;
+delete forest;
+delete river;
+delete bridge;
+delete temple;
+delete treasure;
+
     return 0;
 }
